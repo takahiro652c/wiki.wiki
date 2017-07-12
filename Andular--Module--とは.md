@@ -5,10 +5,10 @@
 Angularにはcomponent, directive, pipeの3種類のview classがある。
 
 ### exports
-この配列に追加されたdeclarationsの要素は他のmoduleで使えるようになる。(exportする)
+他のmoduleで使えるようにするdeclarationsの要素。(exportする)
 
 ### imports
-他のmodule内でexportされたclassをimportする。
+このmodule全体で使う物をimport。
 
 ### providers
 このmodule内でglobalに使うservice。
