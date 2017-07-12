@@ -1,11 +1,18 @@
 ## property
+
 ### declarations
-the view classes that belong to this module. Angular has three kinds of view classes: components, directives, and pipes.
+このmoduleに属するview classの配列。
+Angularにはcomponent, directive, pipeの3種類のview classがある。
+
 ### exports
-the subset of declarations that should be visible and usable in the component templates of other modules.
+この配列に追加されたdeclarationsの要素は他のmoduleで使えるようになる。(exportする)
+
 ### imports
-other modules whose exported classes are needed by component templates declared in this module.
+他のmodule内でexportされたclassをimportする。
+
 ### providers
-creators of services that this module contributes to the global collection of services; they become accessible in all parts of the app.
+このmodule内でglobalに使うservice。
+
 ### bootstrap
-the main application view, called the root component, that hosts all other app views. Only the root module should set this bootstrap property.
+root component。
+root moduleにだけ設置するべきproperty。
